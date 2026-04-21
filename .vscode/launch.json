@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Calculadora JavaFX PRO",
+      "request": "launch",
+      "mainClass": "Main",
+      "vmArgs": "--module-path C:/Users/hp/Downloads/javafx-sdk-17.0.18/lib --add-modules javafx.controls,javafx.fxml",
+      "classPaths": [
+        "C:/Users/hp/Documents/CalculadoraFX/bin",
+        "C:/Users/hp/Documents/CalculadoraFX/lib/exp4j-0.4.8.jar"
+      ]
+    }
+  ]
+}
